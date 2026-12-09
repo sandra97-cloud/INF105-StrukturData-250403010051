@@ -44,3 +44,22 @@ Kedua pohon tersebut memiliki hasil traversal yang sama:
 - Postorder: [B, A]
 
 Dengan demikian, Preorder dan Postorder saja tidak selalu cukup untuk membangun Binary Tree secara unik. Inorder diperlukan sebagai informasi tambahan.
+
+### Hasil Pengujian Otomatis (Unit Testing)
+
+Pengujian otomatis dilakukan menggunakan modul unittest pada Python untuk memastikan seluruh fungsi Binary Tree berjalan dengan benar.
+
+Pengujian meliputi:
+1. Pengujian tinggi pohon, jumlah node, dan jumlah daun.
+2. Pengujian tiga metode DFS Traversal.
+3. Pengujian BFS atau Level-Order Traversal.
+4. Pengujian rekonstruksi Binary Tree.
+
+Hasil pengujian menunjukkan bahwa seluruh 4 test berhasil dijalankan.
+
+### Dokumentasi Unit Testing
+
+Berikut merupakan tangkapan layar hasil pengujian otomatis program menggunakan unittest.
+
+![Hasil Unit Testing](./screenshot/hasil_unittest.png)
+
