@@ -1,6 +1,7 @@
-## Dokumentasi tugas 1
 
-![Hasil Tugas 1](dokumentasi/hasil_tugas_1.png)
+# Dokumentasi Tugas 1
+
+![Hasil Tugas 1](screenshot/hasil_tugas_1.png)
 
 ### Analisis 1 – Kategori Binary Tree
 
