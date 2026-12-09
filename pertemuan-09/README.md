@@ -20,3 +20,27 @@ Algoritma Post-Order Traversal (LRN) digunakan untuk menghitung ukuran total fol
 Pada penghitungan ukuran folder, sistem harus menghitung seluruh file dan subfolder terlebih dahulu sebelum mengetahui total ukuran folder utama. Begitu juga dalam proses penghapusan direktori, isi folder harus dihapus terlebih dahulu sebelum folder induknya dihapus.
 
 Jika menggunakan Pre-Order, folder induk akan diproses terlebih dahulu sebelum bagian anaknya. Oleh karena itu, Post-Order lebih tepat digunakan karena prosesnya berjalan dari bawah ke atas.
+
+### Dokumentasi Tugas 3
+
+![Hasil Tugas 3](./screenshot/hasil_tugas_3.png)
+### Analisis 3
+
+Binary Tree tidak selalu dapat direkonstruksi secara unik jika hanya menggunakan urutan Preorder dan Postorder tanpa Inorder. Hal ini karena kedua traversal tersebut belum memberikan informasi yang cukup untuk menentukan posisi anak kiri dan anak kanan.
+
+Contohnya, terdapat dua pohon berbeda:
+
+**Pohon pertama:**
+- A sebagai Root.
+- B sebagai anak kiri A.
+
+**Pohon kedua:**
+- A sebagai Root.
+- B sebagai anak kanan A.
+
+Kedua pohon tersebut memiliki hasil traversal yang sama:
+
+- Preorder: [A, B]
+- Postorder: [B, A]
+
+Dengan demikian, Preorder dan Postorder saja tidak selalu cukup untuk membangun Binary Tree secara unik. Inorder diperlukan sebagai informasi tambahan.
