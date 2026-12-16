@@ -28,3 +28,6 @@ Jelaskan mengapa pustaka standar modern seperti std::map di C++ dan TreeMap di J
 
 Red-Black Tree lebih banyak digunakan pada pustaka standar seperti std::map di C++ dan TreeMap di Java karena memiliki proses penyeimbangan pohon yang lebih sederhana dan efisien ketika terjadi penambahan maupun penghapusan data. Meskipun AVL Tree memiliki keseimbangan yang lebih ketat sehingga proses pencarian sedikit lebih cepat, AVL Tree membutuhkan lebih banyak rotasi untuk menjaga keseimbangannya. Sementara itu, Red-Black Tree dapat memberikan keseimbangan yang cukup baik dengan jumlah rotasi yang lebih sedikit, sehingga lebih efisien untuk operasi penyisipan, penghapusan, dan pencarian secara umum.
 ![Hasil Tugas 3](screenshot/hasil_tugas_3.png)
+
+## Pertanyaan Analisis 4
+![Hasil Tugas 4](screenshot/hasil_tugas_4.png)
