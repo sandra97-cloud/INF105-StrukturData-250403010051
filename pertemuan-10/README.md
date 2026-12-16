@@ -1,6 +1,7 @@
-**NAMA: Apolonia Alexandria Ongge**
-**NIM:250403010051**
-**KELAS: B**
+## Identitas
+## NAMA: Apolonia Alexandria Ongge
+## NIM:250403010051
+## KELAS: B
 
 ## Pertanyaan Analisis 1
 
